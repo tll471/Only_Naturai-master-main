@@ -1,0 +1,44 @@
+.Text {}
+
+.div-main{
+    display: flex;
+    flex-direction: column;
+    width: 95%;
+    justify-self: center;
+}
+.H2
+{
+    display: flex;
+    justify-content: center;
+    font-size: 18px;
+}   
+.text-p
+{
+    text-align: justify;
+}
+.titulka
+{
+    display: flex;
+    justify-content: center;
+    color: rgb(49, 121, 79);
+}
+
+.Pictures
+{
+    display: flex;
+    justify-self: center;
+    flex-direction: row;
+    margin: 5px;
+    border-radius: 10px;
+
+    min-width: 200px;
+    max-width: 400px;
+    min-height: 250px;
+    max-height: 300px;
+}
+.Pictures2
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
